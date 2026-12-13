@@ -109,6 +109,17 @@ npm --prefix apps/web install
 npm --prefix apps/server install
 ```
 
+### Create local environment files
+
+Create local configuration files from the tracked templates before starting both applications:
+
+```bash
+cp apps/server/.env.example apps/server/.env
+cp apps/web/.env.example apps/web/.env
+```
+
+The web file configures `VITE_API_URL` and the public `VITE_LAUNCH_AT` countdown timestamp. The server file contains runtime settings and secret placeholders; replace those placeholders locally and never commit real credentials.
+
 ### Environment variables
 
 The server reads the following variables:
