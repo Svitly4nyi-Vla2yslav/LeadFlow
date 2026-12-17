@@ -1,3 +1,4 @@
+import { DeveloperCredit } from '../DeveloperCredit';
 import { FormEvent, ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import styled, { keyframes } from 'styled-components';
 import { api } from '../api/client';
@@ -218,6 +219,7 @@ export default function LaunchGate({ children }: { children: ReactNode }) {
         <Digits>{units.map(([label, value]) => <Unit key={label}><Number>{value}</Number><Label>{label}</Label></Unit>)}</Digits>
         <Footer><span>{t('launch.planned')}</span><span>{t('launch.standby')}</span></Footer>
       </TimerPlate>
+      <footer><DeveloperCredit /></footer>
     </Device>
     {accessOpen && <Overlay onMouseDown={event => { if (event.target === event.currentTarget) setAccessOpen(false); }}>
       <AccessPanel onSubmit={login}>

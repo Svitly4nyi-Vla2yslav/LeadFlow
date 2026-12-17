@@ -1,3 +1,4 @@
+import { DeveloperCredit } from './DeveloperCredit';
 import { useEffect } from 'react';
 import { useRoutes, useLocation } from 'react-router-dom';
 import styled from 'styled-components';
@@ -21,5 +22,5 @@ export default function App(){
   // Реагує лише на зміну шляху: query/hash на тому самому маршруті не запускають прокрутку повторно.
   // Виклик миттєвий і не потребує cleanup, оскільки слухачі чи таймери не створюються.
   useEffect(()=>{window.scrollTo(0,0)},[loc.pathname]);
-  return (<Shell><Sidebar/><div style={{ minWidth: 0 }}><Topbar/><Main>{element}</Main></div><MobileNav/></Shell>);
+  return (<Shell><Sidebar/><div style={{ minWidth: 0 }}><Topbar/><Main>{element}</Main><footer className="leadflow-app-footer"><DeveloperCredit /></footer></div><MobileNav/></Shell>);
 }
