@@ -343,6 +343,9 @@ The current frontend exposes routes for:
 - `/` — dashboard
 - `/clients` — client list
 - `/clients/:id` — client details
+- `/leads` — lead management
+- `/calls` — outbound call tasks and Emma launch for ready tasks
+- `/data` — JSON/CSV lead import with column mapping and preview, and CRM data export
 - `/messages` — messages
 - `/email` — email section
 - `/maps` — map/local lead tools
